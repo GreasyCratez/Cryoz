@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "cryoz",
+  "kind": "effect",
+  "style": "reverb",
+  "family": "Verb",
+  "tags": ["lo-fi", "bbd", "multi-tap", "resonator", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "reverb", "stereo"],
+  "vst3": "Fx|Reverb"
+}
